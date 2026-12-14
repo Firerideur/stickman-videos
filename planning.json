@@ -1,0 +1,15 @@
+{
+  "fuseau": "Europe/Paris",
+  "heure": "18:45",
+  "base_url": "https://firerideur.github.io/stickman-videos/",
+  "publications": [
+    {
+      "date": "2026-12-14",
+      "id": "et-si-foudre",
+      "fichier": "videos/2026-12-14_et-si-foudre.mp4",
+      "titre": "Et si tu pouvais contrôler la foudre ?",
+      "legende": "Et si tu pouvais contrôler la foudre ? ⚡\n\nDis-moi en commentaire ce que tu ferais avec ce pouvoir 👇\n\n#stickman #animation #animation3d #foudre #superpouvoir #etsi",
+      "couverture_ms": 2200
+    }
+  ]
+}
